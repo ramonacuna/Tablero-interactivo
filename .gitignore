@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+env/
+venv/
+.venv/
+.vscode/
+.idea/
+src/database/*.db
+src/database/*.db-journal
+src/database/*.db-wal
+src/database/*.db-shm
+scratch/
